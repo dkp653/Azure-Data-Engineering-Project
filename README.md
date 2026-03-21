@@ -51,15 +51,8 @@ Azure-Data-Engineering-Project/
 
 ## 🔄 ADF Pipelines
 
-### Initial Load Pipeline
-- Loads data from GitHub API into Azure SQL Database
-
-![Initial Pipeline](Screenshots/Copydata_from_src_to_bronze.png)
-
-### Incremental Load Pipeline
-- Uses watermark logic to load only new data
-
-![Incremental Pipeline](Screenshots/Incremental_Pipeline.png)
+- Initial pipeline loads data from GitHub API into Azure SQL
+- Incremental pipeline processes only new data using watermark logic
 
 ---
 
@@ -90,13 +83,12 @@ Azure-Data-Engineering-Project/
 
 ---
 
-## ⏱️ Incremental Load Tracking
+## ⏱️ Incremental Data Load
 
-**Before Load**  
-![Before](Screenshots/watermark_before_load.png)
-
-**After Load**  
-![After](Screenshots/watermark_after_load.png)
+- Implemented incremental loading using a watermark table
+- The pipeline retrieves the last processed date and current date dynamically
+- Only new data between these dates is loaded into the Bronze layer
+- Watermark table is updated after each successful run
 
 ---
 
