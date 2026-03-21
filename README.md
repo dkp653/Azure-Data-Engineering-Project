@@ -38,36 +38,11 @@ GitHub API → ADF → Azure SQL → ADLS (Bronze) → Databricks (Silver, Gold)
 - End-to-end orchestration using Databricks Workflows
 
 Azure-Data-Engineering-Project/
-│
 ├── RawData/
-│ ├── SalesData.csv
-│ └── IncrementalSales.csv
-│
 ├── ADF/
-│ ├── copydata_src_to_bronze.json
-│ └── Incremental_Pipeline.json
-│
 ├── Databricks/
-│ ├── Notebooks/
-│ │ ├── db_notebook.py
-│ │ ├── silver_notebook.py
-│ │ ├── gold_dim_branch.py
-│ │ ├── gold_dim_dealer.py
-│ │ ├── gold_dim_date.py
-│ │ ├── gold_dim_model.py
-│ │ └── gold_fact_sales.py
-│ │
-│ └── Workflows/
-│ └── EndtoEndpipeline_workflow.json
-│
 ├── sql/
-│ ├── SalesData.sql
-│ └── stored_procedure.sql
-│
 ├── Architecture/
-│ ├── Architecture.png
-│ └── star_schema.png
-│
 ├── screenshots/
 └── README.md
 
